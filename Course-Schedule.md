@@ -1,14 +1,14 @@
 # Week 1 - Week of 3 September 2018
 
 ## Introductions
-- [Slides](https://pippinbarr.github.io/cart253-2018/modules/introductions/)
+- [Slides](https://pippinbarr.github.io/cart253-2018/modules/introductions/index.html)
 - [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/introductions/introductions.md)
 
 ##### Resources
 - [[Course Outline]]
 
 ## Why?
-- [Slides](https://pippinbarr.github.io/cart253-2018/modules/why/)
+- [Slides](https://pippinbarr.github.io/cart253-2018/modules/why/index.html)
 - [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/why/why.md)
 
 ##### Resources
