@@ -23,8 +23,11 @@
 ## Drawing 2
 - Drawing 2 - Images
 
-## Style and Debugging 1 - Comments, Consoles and Documentation
-- Style and Debugging 1 - Comments and Consoles
+## Best Practice 1 - Comments
+
+## Debugging 1 - console.log
+
+## Best Practice 2 - Read the Manual
 
 ## [[Assignment 1 - Self Portrait]]
 
@@ -35,9 +38,10 @@
 ## Review
 ## Tools 2 - Introducing Git, GitHub, and SourceTree
 ## Variables and math
-## Style and Debugging 2 - Variables
+## Best Practice 3 - Variables
+## Debugging 2 - Variables
 ## Time 1 - setup and draw
-## Style and Debugging 3 - Functions and time
+## Debugging 3 - Functions and time
 ## Physics 1 - Position and velocity
 ## Assignment 2 - Moving Pictures
 
@@ -52,8 +56,8 @@
 ## Game 1 - Click the moving thing
 ## Input 2 - The keyboard
 ## Game 2 - Reaction time test
-## Style and Debugging 4 - Program Flow
-## Code Reuse 1 - Introduction
+## Best Practice 4 - Program Flow
+## Debugging 4 - Program Flow
 ## Assignment 3 - ...
 ## Mid-term project assigned (3 weeks to do it)
 
@@ -67,7 +71,8 @@
 ## Loops 1 - While
 ## Loops 2 - For
 ## Game 4 - Where's Wally?
-## Style and Debugging 5 - Program Flow 2
+## Best Practice 5 - Program Flow 2
+## Debugging 5 - Program Flow 2
 ## Assignment 4 - ...
 
 ---
@@ -78,8 +83,8 @@
 ## Functions 1 - Organising your life
 ## Functions 2 - Parameters and reuse
 ## Functions 3 - Return values and calculation
-## Style and Debugging 6 - Functions
-## Code reuse 2 - Functions
+## Best Practice 6 - Functions and reuse
+## Debugging 6 - Functions
 ## Game 5 - ...
 ## Assignment 5 - ...
 ## Mid-term due next week
@@ -95,8 +100,8 @@
 ## Data Structures 2 - Nested JavaScript Objects, JSON?
 ## Objects 1 - Thinking in Objects
 ## Objects 2 - Classes and instances
-## Style and Debugging 7 - Object Oriented Programming
-## Code reuse 3 - OOP ?? Object 1 already does it?
+## Best Practice 7 - Object Oriented Programming and Reuse
+## Debugging 8 - Object Oriented Programming
 ## Game 6 - ...
 ## Assignment 6 - ...
 
@@ -108,8 +113,9 @@
 ## Data Structures 3 - Arrays
 ## Loops 3 - For loops and arrays
 ## Data Structures 4 - Nested Arrays
-## Style and Debugging 8 - Arrays
-## Style and Debugging 9 - Review
+## Debugging 8 - Arrays
+## Debugging 9 - Review
+## Best Practice 8 - Review
 ## Game 7 - ...
 ## Assignment 7 - ...
 ## Final project assigned (have until end of course)
@@ -132,9 +138,9 @@
 # Week 9 - Week of 29 October 2018
 
 ## Review
-## Code Reuse 4 - Introducing Libraries
-## Code Reuse 5 - Library workflow
-## Code Reuse 6 - Finding libraries
+## Libraries 1 - Introducing Libraries
+## Libraries 2 - Library workflow
+## Libraries 3 - Finding libraries
 ## Sound 2 - Howler
 ## Sound 3 - Gibber
 
