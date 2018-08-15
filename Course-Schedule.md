@@ -35,6 +35,7 @@
 ## Graphics 2 - Images
 ## Tools 2 - Version control
 ## Core 2 - Variables (and math)
+## Core 3 - Time
 ## Debugging 2 - Variables
 ## Debugging 3 - Time
 ## Physics 1 - Position and velocity
@@ -48,7 +49,7 @@
 ## Review
 ## Tools 3 - Commit messages
 ## Input 1 - Mouse input
-## Core 3 - Conditionals
+## Core 4 - Conditionals
 ## Game 1 - Click the moving thing
 ## Input 2 - Keyboard input
 ## Game 2 - Reaction time test
@@ -64,8 +65,8 @@
 ## Review
 ## Physics 2 - Collisions
 ## Game 3 - Pong
-## Core 4 - `while` loops
-## Core 5 - `for` loops
+## Core 5 - `while` loops
+## Core 6 - `for` loops
 ## Game 4 - Where's Wally?
 ## Debugging 5 - Loops
 ## Exercise 4 - ...
@@ -75,7 +76,7 @@
 # Week 5 - Week of 1 October 2018
 
 ## Review
-## Core 6 - Functions
+## Core 7 - Functions
 ## Debugging 6 - Functions
 ## Sound 1 - Basic sound
 ## Game 5 - Sound game
@@ -94,9 +95,9 @@
 # Week 7 - Week of 15 October 2018
 
 ## Review
-## Core 7 - JavaScript Objects
-## Core 8 - Thinking in Objects
-## Core 9 - Classes and instances
+## Core 8 - JavaScript Objects
+## Core 9 - Thinking in Objects
+## Core 10 - Classes and instances
 ## Debugging 8 - Object Oriented Programming
 ## Game 6 - Multiple avatars
 ## Exercise 6 - ...
@@ -109,8 +110,8 @@
 
 
 ## Review
-## Core 10 - Arrays
-## Core 11 - `for` loops and arrays
+## Core 11 - Arrays
+## Core 12 - `for` loops and arrays
 ## Debugging 8 - Arrays
 ## Debugging 9 - Review
 ## Game 7 -
@@ -121,7 +122,7 @@
 # Week 9 - Week of 29 October 2018
 
 ## Review
-## Core 12 - Nested Arrays
+## Core 13 - Nested Arrays
 ## Graphics 3 - Transformations
 ## Physics 3 - Polar coordinates and velocity
 ## Game 8 - Spaceship / Spacelove
