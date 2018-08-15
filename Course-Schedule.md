@@ -19,12 +19,12 @@
 
 ## Core 1 - `setup()` and `draw()`
 
-## Drawing 1 - The basics
+## Graphics 1 - The basics
 - Drawing 1 - Basic drawing and colour
 
-## Best Practice 1 - Commenting
+## Core 2 - Commenting
 ## Debugging 1 - The JavaScript console
-## Best Practice 2 - Read the Manual
+## Core 3 - Reading Documentation
 ## [[Exercise 1 - Self Portrait]]
 
 ---
@@ -32,13 +32,11 @@
 # Week 2 - Week of 10 September 2018
 
 ## Review
-## Drawing 2 - Images
-- Drawing 2 - Images
+## Graphics 2 - Images
 ## Tools 2 - Version control
-## Core 2 - Variables and math
-## Best Practice 3 - Variables
+## Core 4 - Variables (and math)
 ## Debugging 2 - Variables
-## Debugging 3 - Functions and time
+## Debugging 3 - Time
 ## Physics 1 - Position and velocity
 
 ## Exercise 2 - Moving Pictures
@@ -49,13 +47,12 @@
 
 ## Review
 ## Tools 3 - Commit messages
-## Core 3 - Mouse input
-## Core 4 - Conditionals
+## Core 5 - Mouse input
+## Core 6 - Conditionals
 ## Game 1 - Click the moving thing
-## Core 5 - Keyboard input
+## Core 7 - Keyboard input
 ## Game 2 - Reaction time test
-## Best Practice 4 - Program Flow
-## Debugging 4 - Program Flow
+## Debugging 4 - Events
 
 ## Exercise 3 - ...
 ## Project 1 assigned
@@ -67,11 +64,10 @@
 ## Review
 ## Physics 2 - Collisions
 ## Game 3 - Pong
-## Core 6 - `while` loops
-## Core 7 - `for` loops
+## Core 8 - `while` loops
+## Core 9 - `for` loops
 ## Game 4 - Where's Wally?
-## Best Practice 5 - Program Flow 2
-## Debugging 5 - Program Flow 2
+## Debugging 5 - Loops
 ## Exercise 4 - ...
 
 ---
@@ -79,13 +75,10 @@
 # Week 5 - Week of 1 October 2018
 
 ## Review
-## Functions 1 - Organising your life
-## Functions 2 - Parameters and reuse
-## Functions 3 - Return values and calculation
-## Best Practice 6 - Functions and reuse
+## Core 10 - Functions
 ## Debugging 6 - Functions
 ## Sound 1 - Basic sound
-## Game 5 - ...
+## Game 5 - Sound game
 ## Exercise 5 - ...
 
 ---
@@ -101,13 +94,11 @@
 # Week 7 - Week of 15 October 2018
 
 ## Review
-## Objects 1 - JavaScript Objects
-## Objects 2 - Nested JavaScript Objects, JSON?
-## Objects 3 - Thinking in Objects
-## Objects 4 - Classes and instances
-## Best Practice 7 - Object Oriented Programming and Reuse
+## Core 11 - JavaScript Objects
+## Core 12 - Thinking in Objects
+## Core 13 - Classes and instances
 ## Debugging 8 - Object Oriented Programming
-## Game 6 - ...
+## Game 6 - Multiple avatars
 ## Exercise 6 - ...
 
 ## Project 2 assigned
@@ -118,13 +109,11 @@
 
 
 ## Review
-## Data Structures 3 - Arrays
-## Loops 3 - For loops and arrays
-## Data Structures 4 - Nested Arrays
+## Core 14 - Arrays
+## Core 15 - `for` loops and arrays
 ## Debugging 8 - Arrays
 ## Debugging 9 - Review
-## Best Practice 8 - Review
-## Game 7 - ...
+## Game 7 -
 ## Exercise 7 - ...
 
 ---
@@ -132,7 +121,8 @@
 # Week 9 - Week of 29 October 2018
 
 ## Review
-## Transformations
+## Core 16 - Nested Arrays
+## Graphics 3 - Transformations
 ## Physics 3 - Polar coordinates and velocity
 ## Game 8 - Spaceship / Spacelove
 ## Other
