@@ -22,9 +22,9 @@
 ## Graphics 1 - The basics
 - Drawing 1 - Basic drawing and colour
 
-## Core 2 - Commenting
+## Best Practice 1 - Commenting
 ## Debugging 1 - The JavaScript console
-## Core 3 - Reading Documentation
+## Best Practice 2 - Reading Documentation
 ## [[Exercise 1 - Self Portrait]]
 
 ---
@@ -34,7 +34,7 @@
 ## Review
 ## Graphics 2 - Images
 ## Tools 2 - Version control
-## Core 4 - Variables (and math)
+## Core 2 - Variables (and math)
 ## Debugging 2 - Variables
 ## Debugging 3 - Time
 ## Physics 1 - Position and velocity
@@ -47,10 +47,10 @@
 
 ## Review
 ## Tools 3 - Commit messages
-## Core 5 - Mouse input
-## Core 6 - Conditionals
+## Input 1 - Mouse input
+## Core 3 - Conditionals
 ## Game 1 - Click the moving thing
-## Core 7 - Keyboard input
+## Input 2 - Keyboard input
 ## Game 2 - Reaction time test
 ## Debugging 4 - Events
 
@@ -64,8 +64,8 @@
 ## Review
 ## Physics 2 - Collisions
 ## Game 3 - Pong
-## Core 8 - `while` loops
-## Core 9 - `for` loops
+## Core 4 - `while` loops
+## Core 5 - `for` loops
 ## Game 4 - Where's Wally?
 ## Debugging 5 - Loops
 ## Exercise 4 - ...
@@ -75,7 +75,7 @@
 # Week 5 - Week of 1 October 2018
 
 ## Review
-## Core 10 - Functions
+## Core 6 - Functions
 ## Debugging 6 - Functions
 ## Sound 1 - Basic sound
 ## Game 5 - Sound game
@@ -94,9 +94,9 @@
 # Week 7 - Week of 15 October 2018
 
 ## Review
-## Core 11 - JavaScript Objects
-## Core 12 - Thinking in Objects
-## Core 13 - Classes and instances
+## Core 7 - JavaScript Objects
+## Core 8 - Thinking in Objects
+## Core 9 - Classes and instances
 ## Debugging 8 - Object Oriented Programming
 ## Game 6 - Multiple avatars
 ## Exercise 6 - ...
@@ -109,8 +109,8 @@
 
 
 ## Review
-## Core 14 - Arrays
-## Core 15 - `for` loops and arrays
+## Core 10 - Arrays
+## Core 11 - `for` loops and arrays
 ## Debugging 8 - Arrays
 ## Debugging 9 - Review
 ## Game 7 -
@@ -121,7 +121,7 @@
 # Week 9 - Week of 29 October 2018
 
 ## Review
-## Core 16 - Nested Arrays
+## Core 12 - Nested Arrays
 ## Graphics 3 - Transformations
 ## Physics 3 - Polar coordinates and velocity
 ## Game 8 - Spaceship / Spacelove
