@@ -40,13 +40,13 @@ After completing this course, students should be able to:
 Each class will include time spent with the instructor running through the week's programming topics, showing examples, and doing live coding to illustrate ideas.
 
 ### Weekly exercises
-Weeks that involve specific lessons from the textbook will include an evaluated exercise in which students will write their own code to illustrate their mastery of the concepts.
+Most weeks will include an evaluated exercise in which students will write their own code to illustrate their mastery of the concepts covered that week.
 
-### Assignments
-There will be two graded assignments during the course. Each will be used as an opportunity for students to practice and develop their programming skills in the context of their own creative ideas.
+### Projects
+There will be three graded projects during the course. Each will be used as an opportunity for students to practice and develop their programming skills within a provided framework, but with more room for their own creative ideas.
 
 ### Studio
-All classes will include significant time for students to work on their assignments and exercises with the instructor and a teaching assistant present to support both their technical and conceptual approach.
+All classes will include significant time for students to work on their projects and exercises with the instructor and a teaching assistant present to support both their technical and conceptual approach.
 
 
 ## Expected skills
@@ -66,22 +66,18 @@ Additionally, students will create their own repository on GitHub to save, track
 Specific evaluation requirements will be provided when assigned.
 
 * Weekly exercises (20%)
-   * 8 exercises worth 2.5% each
-* Mid-term project (15%)
-   * Implementation
-   * Artist's statement
-* Final project (45%)
-   * Concept and technical pitch (5%)
-   * Project (40%)
-      * Implementation
-      * Artist's statement
+   * 10 exercises worth 2% each
+* Projects (60%)
+  * Project 1 (10%)
+  * Project 2 (20%)
+  * Project 3 (30%)
 * Participation (20%)
    * Participation includes attendance, asking questions, asking for help, contributing to discussions, editing the wiki to share ideas, participating in critiques, and coming to office hours (even if it's just to show off your work!)
 
 
 ## French
 
-Students have the right to write assignments in French at Concordia. Pippin can read French at an intermediate level, but naturally this may impact the quality of feedback possible (especially on writing skills). Presenting in French is to be avoided. Given that this is a programming course, this means you are welcome to name variables and functions in French as well as to write comments in French.
+Students have the right to write in French at Concordia. Pippin can read French at an intermediate level, but naturally this may impact the quality of feedback possible (especially on writing skills). Presenting in French is to be avoided. Given that this is a programming course, this means you are welcome to name variables and functions in French as well as to write comments in French.
 
 
 ## Policy
