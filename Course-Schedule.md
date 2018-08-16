@@ -14,7 +14,7 @@
 ##### Resources
 - [p5.js](https://p5js.org/)
 
-## Tools 1 - Developer tools
+## Tools 1 - The tools of the trade
 - Tools 1 - Atom, atom-live-server, Chrome, p5.js, template project
 
 ## Core 1 - `setup()` and `draw()`
