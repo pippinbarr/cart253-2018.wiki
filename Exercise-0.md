@@ -2,15 +2,15 @@
 
 ## Brief
 
-Starting from scratch or with the starter code provided, create a "spiritual self-portrait" using p5's various drawing functions such as `ellipse()`, `rect()`, `line()` and so on. Don't forget to [read the p5 reference](https://p5js.org/reference/) to discover more drawing possibilities!
+Starting from scratch or with the starter code provided, create a "spiritual self-portrait" using p5's various drawing functions such as `ellipse()`, `rect()`, `line()` and so on. Don't forget to [read the p5 reference](https://p5js.org/reference/) to discover more drawing possibilities! (By "spiritual self-portrait" I just mean that the face you draw should somehow "feel like" it's you, even though it obviously will be hard to make it look exactly like you!)
 
 This exercise is not going to be submitted or graded but __it is not optional__!
 
 ## Challenges
 
-1. Create a face (and body if desired) that is clearly distinct from the starter code.
+1. Create a face (and body if desired) that is clearly distinct from the starter code and that spiritually resembles you.
 1. Use at least one drawing function not used in the starter code (it uses `ellipse()`, `rect()`, and `line()`).
-1. Mae sure you change/add/subtract comments to make your program clear and easy for someone else to understand
+1. Make sure you change/add/subtract comments to make your program clear and easy for someone else to understand
 
 ## Starter Code
 
