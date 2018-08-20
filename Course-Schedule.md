@@ -1,31 +1,20 @@
 # Week 1 - Week of 3 September 2018
 
-## Introductions
-- [Slides](https://pippinbarr.github.io/cart253-2018/modules/introductions/index.html)
-- [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/introductions/introductions.md)
+## Introductions ([Slides](https://pippinbarr.github.io/cart253-2018/modules/introductions/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/introductions/introductions.md))
 
-##### Resources
-- [[Course Outline]]
+## Why? ([Slides](https://pippinbarr.github.io/cart253-2018/modules/why/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/why/why.md))
 
-## Why?
-- [Slides](https://pippinbarr.github.io/cart253-2018/modules/why/index.html)
-- [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/why/why.md)
+## Tools 1 - The tools of the trade ([Slides](https://pippinbarr.github.io/cart253-2018/modules/tools-1/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/tools-1/tools-1.md))
 
-##### Resources
-- [p5.js](https://p5js.org/)
+## Graphics 1 - Drawing shapes ([Slides](https://pippinbarr.github.io/cart253-2018/modules/graphics-1/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/graphics-1/graphics-1.md))
 
-## Tools 1 - The tools of the trade
-- Tools 1 - Atom, atom-live-server, Chrome, p5.js, template project
+## Best Practice 1 - Commenting ([Slides](https://pippinbarr.github.io/cart253-2018/modules/best-practice-1/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/best-practice-1/best-practice-1.md))
 
-## Core 1 - `setup()` and `draw()`
+## Debugging 1 - The JavaScript console ([Slides](https://pippinbarr.github.io/cart253-2018/modules/debugging-1/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/debugging-1/debugging-1.md))
 
-## Graphics 1 - The basics
-- Drawing 1 - Basic drawing and colour
+## Best Practice 2 - Reading the Manual  ([Slides](https://pippinbarr.github.io/cart253-2018/modules/best-practice-2/index.html), [Notes](https://github.com/pippinbarr/cart253-2018/blob/master/modules/best-practice-2/best-practice-2.md))
 
-## Best Practice 1 - Commenting
-## Debugging 1 - The JavaScript console
-## Best Practice 2 - Reading Documentation
-## [[Exercise 0]] - Spiritual Self Portrait
+## [[Exercise 0]] - Spiritual Self-Portrait
 
 ---
 
