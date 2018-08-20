@@ -25,7 +25,7 @@
 ## Best Practice 1 - Commenting
 ## Debugging 1 - The JavaScript console
 ## Best Practice 2 - Reading Documentation
-## [[Exercise 1]] - Spiritual Self Portrait
+## [[Exercise 0]] - Spiritual Self Portrait
 
 ---
 
@@ -40,7 +40,7 @@
 ## Debugging 3 - Time
 ## Physics 1 - Position and velocity
 
-## Exercise 2 - Moving Pictures
+## Exercise 1 - Moving Pictures
 
 ---
 
@@ -55,7 +55,7 @@
 ## Game 2 - Reaction time test
 ## Debugging 4 - Events
 
-## Exercise 3 - ...
+## Exercise 2 - ...
 ## Project 1 assigned
 
 ---
@@ -69,7 +69,7 @@
 ## Core 6 - `for` loops
 ## Game 4 - Where's Wally?
 ## Debugging 5 - Loops
-## Exercise 4 - ...
+## Exercise 3 - ...
 
 ---
 
@@ -80,13 +80,13 @@
 ## Debugging 6 - Functions
 ## Sound 1 - Basic sound
 ## Game 5 - Sound game
-## Exercise 5 - ...
 
 ---
 
 # Week 6 - Week of 8 October 2018
 
 ## Project 1 due tonight
+## Exercise 4 - ...
 
 ## Review
 
@@ -100,7 +100,7 @@
 ## Core 10 - Classes and instances
 ## Debugging 8 - Object Oriented Programming
 ## Game 6 - Multiple avatars
-## Exercise 6 - ...
+## Exercise 5 - ...
 
 ## Project 2 assigned
 
@@ -115,7 +115,7 @@
 ## Debugging 8 - Arrays
 ## Debugging 9 - Review
 ## Game 7 -
-## Exercise 7 - ...
+## Exercise 6 - ...
 
 ---
 
@@ -128,8 +128,6 @@
 ## Game 8 - Spaceship / Spacelove
 ## Other
 
-## Exercise 8 - ...
-
 ---
 
 # Week 10 - Week of 5 November 2018
@@ -138,6 +136,8 @@
 
 ## Review
 ## Project 3 assigned
+## Exercise 7 - ...
+
 
 ---
 
@@ -149,6 +149,7 @@
 ## Libraries 3 - Finding libraries
 ## Sound 2 - Howler
 ## Sound 3 - Gibber
+## Exercise 8 - ...
 
 ---
 
