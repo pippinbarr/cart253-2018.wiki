@@ -25,7 +25,7 @@
 ## Best Practice 1 - Commenting
 ## Debugging 1 - The JavaScript console
 ## Best Practice 2 - Reading Documentation
-## [[Exercise 1 - Self Portrait]]
+## [[Exercise 1]] - Spiritual Self Portrait
 
 ---
 
